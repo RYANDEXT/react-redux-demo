@@ -1,0 +1,2 @@
+export const ADD_SANDWICH = "ADD_SANDWICH";
+export const REMOVE_SANDWICH = "REMOVE_SANDWICH";
